@@ -14,19 +14,15 @@
 #include <string>
 using namespace std;
 
-// ====================================================================
-// PROTOTIPOS: un módulo por ejercicio
-// ====================================================================
 void ejercicio1SensorAprobacion();
 void ejercicio2ContadorVidas();
 void ejercicio3RegistroJugador();
 void ejercicio4ControlInventario();
 
-// Ejercicio 3: agrupación heterogénea de datos bajo una misma entidad
 struct Jugador {
-    string nickname;  // Texto
-    int    nivel;     // Entero
-    bool   esVIP;     // Booleano: Verdadero o Falso
+    string nickname;
+    int    nivel;
+    bool   esVIP;
 };
 
 int main() {
@@ -45,11 +41,8 @@ int main() {
     return 0;
 }
 
-// ====================================================================
-// EJERCICIO 1 (VERDE): constante, variables y condicional
-// ====================================================================
 void ejercicio1SensorAprobacion() {
-    const int NOTA_MINIMA = 6;      // constante: no puede reasignarse
+    const int NOTA_MINIMA = 6;
     double nota1, nota2, promedio;
 
     cout << "\n--- Ejercicio 1: El Sensor de Aprobacion ---" << endl;
@@ -68,25 +61,19 @@ void ejercicio1SensorAprobacion() {
     }
 }
 
-// ====================================================================
-// EJERCICIO 2 (AMARILLO): bucle mientras (while)
-// ====================================================================
 void ejercicio2ContadorVidas() {
     int vidas = 3;
 
     cout << "\n--- Ejercicio 2: El Bucle del Contador de Vidas ---" << endl;
     while (vidas > 0) {
         cout << "Jugador activo. Vidas restantes: " << vidas << endl;
-        vidas = vidas - 1;          // impacto de un obstaculo
+        vidas = vidas - 1;
     }
     cout << "GAME OVER" << endl;
 }
 
-// ====================================================================
-// EJERCICIO 3 (NARANJA): estructura struct Jugador
-// ====================================================================
 void ejercicio3RegistroJugador() {
-    Jugador jugador1;               // instancia del objeto Jugador
+    Jugador jugador1;
     int vip;
 
     cout << "\n--- Ejercicio 3: Registro de Jugador en Memoria ---" << endl;
@@ -109,9 +96,6 @@ void ejercicio3RegistroJugador() {
     }
 }
 
-// ====================================================================
-// EJERCICIO 4 (ROJO): vector y recorrido con contador
-// ====================================================================
 void ejercicio4ControlInventario() {
     int stock[5] = {12, 0, 5, 30, 0};
     int i = 0;
