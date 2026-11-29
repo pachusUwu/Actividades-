@@ -56,7 +56,7 @@ git remote set-url origin https://github.com/pachusUwu/repasogeneral.git
 git remote set-url --add --push origin https://github.com/pachusUwu/repasogeneral.git
 
 # 3. GitLab como SEGUNDO push (emergencia)
-git remote set-url --add --push origin https://gitlab.com/TU-USUARIO/repasogeneral.git
+git remote set-url --add --push origin https://gitlab.com/pachusUwu/repasogeneral.git
 
 # Verificar
 git remote -v

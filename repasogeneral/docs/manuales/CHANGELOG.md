@@ -39,7 +39,7 @@ y el versionado semántico [SemVer](https://semver.org/lang/es/).
 ```powershell
 git remote set-url origin https://github.com/pachusUwu/repasogeneral.git
 git remote set-url --add --push origin https://github.com/pachusUwu/repasogeneral.git
-git remote set-url --add --push origin https://gitlab.com/TU-USUARIO/repasogeneral.git
+git remote set-url --add --push origin https://gitlab.com/pachusUwu/repasogeneral.git
 ```
 
 - Verificación con `git remote -v`: deben aparecer 3 líneas (1 fetch + 2 push).

@@ -206,7 +206,7 @@ La configuración se hace con tres comandos:
 ```powershell
 git remote set-url origin https://github.com/pachusUwu/repasogeneral.git
 git remote set-url --add --push origin https://github.com/pachusUwu/repasogeneral.git
-git remote set-url --add --push origin https://gitlab.com/TU-USUARIO/repasogeneral.git
+git remote set-url --add --push origin https://gitlab.com/pachusUwu/repasogeneral.git
 ```
 
 El primer comando fija la **URL de lectura** (fetch). El segundo agrega GitHub
