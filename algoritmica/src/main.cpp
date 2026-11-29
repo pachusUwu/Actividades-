@@ -29,7 +29,7 @@ int main() {
     cout << "=====================================================" << endl;
     cout << " ACTIVIDAD 9 - PENSAR ANTES DE PROGRAMAR             " << endl;
     cout << " Laboratorio de Programacion - 5to 3ra A-B           " << endl;
-    cout << " Estudiante: Ian Quiroga                             " << endl;
+    cout << " Estudiante: Ian Quiroga - 5to 3ra                   " << endl;
     cout << "=====================================================" << endl;
 
     ejercicio1SensorAprobacion();
