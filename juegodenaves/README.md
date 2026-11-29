@@ -11,7 +11,7 @@ y métodos `public:`), con el **Desafío Obligatorio** ya implementado.
 ├── LICENSE
 ├── README.md
 ├── docs/
-│   ├── InformeEEST1_LPR2026_ACT08_G03_v1.0.0.pdf
+│   ├── InformeEEST1_LPR2026_ACT08_QuirogaIan_v1.0.0.pdf
 │   ├── CHANGELOG.md
 │   └── manuales/
 │       ├── manual_programador_v1.0.0.pdf
