@@ -12,7 +12,7 @@ Incluye la configuración **Dual-Remote (GitHub + GitLab)**.
 ├── LICENSE
 ├── README.md
 ├── docs/
-│   ├── InformeEEST1_LPR2026_ACT06_G03_v1.0.0.pdf
+│   ├── InformeEEST1_LPR2026_ACT06_QuirogaIan_v1.0.0.pdf
 │   └── manuales/
 │       ├── manual_programador_v1.0.0.pdf
 │       ├── manual_usuario_v1.0.0.pdf
