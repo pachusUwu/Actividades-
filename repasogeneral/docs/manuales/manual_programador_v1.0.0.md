@@ -3,6 +3,7 @@
 **Proyecto:** `repasogeneral` — Actividad 6 (LPR 5.º 3.ª)
 **Versión:** 1.0.0
 **Autor:** Ian Quiroga
+**Cuenta de GitHub:** pachusUwu (nombre visible: IanQuiroga)
 **Fecha:** 2026
 
 ---

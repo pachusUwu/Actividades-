@@ -3,6 +3,7 @@
 **Proyecto:** `juegodenaves` — Actividad 8 (LPR 5.º 3.ª)
 **Versión:** 1.0.0
 **Autor:** Ian Quiroga
+**Cuenta de GitHub:** pachusUwu (nombre visible: IanQuiroga)
 **Fecha:** 2026
 **Plataforma:** Windows 10/11 (depende de `windows.h` y `conio.h`)
 
