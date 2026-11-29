@@ -12,7 +12,7 @@ Juego contra la IA de consola donde **cada partida se guarda en disco**
 ├── LICENSE
 ├── README.md
 ├── docs/
-│   ├── InformeEEST1_LPR2026_ACT07_G03_Informe_v1.0.0.pdf
+│   ├── InformeEEST1_LPR2026_ACT07_QuirogaIan_Informe_v1.0.0.pdf
 │   ├── CHANGELOG.md
 │   └── manuales/
 │       ├── manual_programador_v1.0.0.pdf
