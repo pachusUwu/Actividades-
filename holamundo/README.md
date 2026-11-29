@@ -1,5 +1,7 @@
 # Actividad 2 — El Taller del Programador (Hola Mundo)
 
+**Autor:** Ian Quiroga – 5.º 3.ª · Cuenta de GitHub: [pachusUwu](https://github.com/pachusUwu) · Nombre visible: **IanQuiroga**
+
 Configuración del entorno de desarrollo (IDE + compilador MinGW/GCC) y primer
 programa de consola en C++.
 

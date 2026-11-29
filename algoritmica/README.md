@@ -1,5 +1,7 @@
 # Algorítmica – Actividad 9: Práctica en Papel «Pensar antes de programar» (LPR 2026)
 
+**Autor:** Ian Quiroga – 5.º 3.ª · Cuenta de GitHub: [pachusUwu](https://github.com/pachusUwu) · Nombre visible: **IanQuiroga**
+
 Resolución individual de los cuatro ejercicios de razonamiento lógico: primero en papel (diagrama de flujo con la **simbología estándar** de la consigna + prueba de escritorio) y luego en un código de referencia en C++.
 
 **E.E.S.T. N.° 1 "Eduardo Ader" – Vicente López** · Laboratorio de Programación 5° 3° A-B · Prof. Mansilla Muñoz York E.

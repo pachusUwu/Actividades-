@@ -1,5 +1,7 @@
 # Actividad 8 — POO en C++: Juego de Naves en Consola
 
+**Autor:** Ian Quiroga – 5.º 3.ª · Cuenta de GitHub: [pachusUwu](https://github.com/pachusUwu) · Nombre visible: **IanQuiroga**
+
 Simulador de combate espacial definiendo la clase `Nave` (atributos `private:`
 y métodos `public:`), con el **Desafío Obligatorio** ya implementado.
 

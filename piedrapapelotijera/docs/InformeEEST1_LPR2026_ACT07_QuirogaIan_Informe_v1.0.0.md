@@ -1,6 +1,7 @@
 # Mini Juego Piedra, Papel o Tijera con Persistencia en Disco
 
 **Estudiante:** Ian Quiroga
+**Cuenta de GitHub:** pachusUwu (nombre visible: IanQuiroga)
 **Curso:** 5.º año — 3.ª División (A-B)
 **Materia:** Laboratorio de Programación (LPR)
 **Institución:** E.E.S.T. N.º 1 «Eduardo Ader» — Vicente López

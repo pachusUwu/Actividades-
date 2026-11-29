@@ -1,5 +1,7 @@
 # Actividad 4 — Manipulación de Cadenas y Punteros en C/C++
 
+**Autor:** Ian Quiroga – 5.º 3.ª · Cuenta de GitHub: [pachusUwu](https://github.com/pachusUwu) · Nombre visible: **IanQuiroga**
+
 Control de acceso por edad operando **directamente sobre la RAM** mediante
 punteros (`&` dirección, `*` desreferenciación) y direcciones hexadecimales.
 

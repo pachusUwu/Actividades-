@@ -1,5 +1,7 @@
 # Actividad 1 — Calculadora de Edad (Python & C++)
 
+**Autor:** Ian Quiroga – 5.º 3.ª · Cuenta de GitHub: [pachusUwu](https://github.com/pachusUwu) · Nombre visible: **IanQuiroga**
+
 Repaso integral de lógica de programación: bisiestos, cantidad de días por mes y
 cálculo de la edad **exacta** (no solo la diferencia de años).
 
