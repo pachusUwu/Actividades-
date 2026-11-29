@@ -25,7 +25,7 @@ int main()
 
     cout << "=====================================================" << endl;
     cout << "   Hola Mundo! Bienvenido al Taller de LPR 2026.   " << endl;
-    cout << "   Estudiante: Ian Quiroga   " << endl;
+    cout << "   Estudiante: Ian Quiroga - 5to 3ra" << endl;
     cout << "=====================================================" << endl;
 
     return 0;

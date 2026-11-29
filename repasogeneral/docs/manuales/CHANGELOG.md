@@ -27,7 +27,7 @@ y el versionado semántico [SemVer](https://semver.org/lang/es/).
 ### Documentación
 - Manual del Programador (`manual_programador_v1.0.0`).
 - Manual del Usuario (`manual_usuario_v1.0.0`).
-- Informe técnico en normas APA v7 (`InformeEEST1_LPR2026_ACT06_G03_v1.0.0`).
+- Informe técnico en normas APA v7 (`InformeEEST1_LPR2026_ACT06_QuirogaIan_v1.0.0`).
 
 ---
 

@@ -12,7 +12,7 @@ flecha (`->`).
 ├── LICENSE
 ├── README.md
 ├── docs/
-│   ├── InformeEEST1_LPR2026_ACT05_G03_v1.0.0.pdf
+│   ├── InformeEEST1_LPR2026_ACT05_QuirogaIan_v1.0.0.pdf
 │   └── manuales/
 │       ├── manual_programador_v1.0.0.pdf
 │       └── manual_programador_v1.0.0.md
