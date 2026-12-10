@@ -2,6 +2,8 @@
 
 **Autor:** Ian Quiroga – 5.º 3.ª · Cuenta de GitHub: [pachusUwu](https://github.com/pachusUwu) · Nombre visible: **IanQuiroga**
 
+Repositorio en GitLab: https://gitlab.com/pachusUwu/Piedrapapelotijera.git
+
 Juego contra la IA de consola donde **cada partida se guarda en disco**
 (`struct` + `fstream`) en `src/historial_partidas.txt`.
 

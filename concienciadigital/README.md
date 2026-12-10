@@ -12,6 +12,7 @@ Simulador en **Python** del filtro de decisiones que aplica un docente o el sist
 | Cuenta de GitHub (usuario propietario) | [pachusUwu](https://github.com/pachusUwu) |
 | Nombre visible en GitHub | IanQuiroga |
 | Repositorio | https://github.com/pachusUwu/conciencia-digital |
+| Repositorio en GitLab | https://gitlab.com/pachusUwu/conciencia-digital.git |
 | Rama | `main` |
 
 ## Lógica de decisión

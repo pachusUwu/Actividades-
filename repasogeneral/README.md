@@ -2,6 +2,8 @@
 
 **Autor:** Ian Quiroga – 5.º 3.ª · Cuenta de GitHub: [pachusUwu](https://github.com/pachusUwu) · Nombre visible: **IanQuiroga**
 
+Repositorio en GitLab: https://gitlab.com/pachusUwu/repasogeneral.git
+
 Suite integradora de los tres pilares de bajo nivel de la primera mitad del
 ciclo: **recursividad**, **búsqueda secuencial** e **intercambio con punteros**.
 Incluye la configuración **Dual-Remote (GitHub + GitLab)**.

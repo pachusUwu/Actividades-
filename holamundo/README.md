@@ -2,6 +2,8 @@
 
 **Autor:** Ian Quiroga – 5.º 3.ª · Cuenta de GitHub: [pachusUwu](https://github.com/pachusUwu) · Nombre visible: **IanQuiroga**
 
+Repositorio en GitLab: https://gitlab.com/pachusUwu/holamundo.git
+
 Configuración del entorno de desarrollo (IDE + compilador MinGW/GCC) y primer
 programa de consola en C++.
 

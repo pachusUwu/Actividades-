@@ -2,6 +2,8 @@
 
 **Autor:** Ian Quiroga – 5.º 3.ª · Cuenta de GitHub: [pachusUwu](https://github.com/pachusUwu) · Nombre visible: **IanQuiroga**
 
+Repositorio en GitLab: https://gitlab.com/pachusUwu/sistemaproyecto.git
+
 Modelar una entidad del mundo real (sensores, módulos de hardware, usuarios)
 con `struct`, controlando sus miembros por referencia con punteros y el operador
 flecha (`->`).

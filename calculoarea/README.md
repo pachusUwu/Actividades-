@@ -2,6 +2,8 @@
 
 **Autor:** Ian Quiroga – 5.º 3.ª · Cuenta de GitHub: [pachusUwu](https://github.com/pachusUwu) · Nombre visible: **IanQuiroga**
 
+Repositorio en GitLab: https://gitlab.com/pachusUwu/calculoarea.git
+
 Cálculo del área de un círculo mediante **funciones modulares** (prototipo +
 definición) y bonus de renderizado de una diana en ASCII.
 
