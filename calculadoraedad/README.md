@@ -35,6 +35,8 @@ cálculo de la edad **exacta** (no solo la diferencia de años).
 
 ## Compilar y ejecutar
 
+Todos los comandos se escriben en la terminal integrada de Visual Studio Code (**Ctrl + Ñ**), con la carpeta `calculadoraedad` abierta en VS Code. No se usa CMD, PowerShell ni MSYS2 por fuera de VS Code.
+
 ```powershell
 # C++
 g++ proyecto_cpp/calculadoraEdad.cpp -o proyecto_cpp/calculadoraEdad.exe

@@ -27,6 +27,8 @@ Simulador en **Python** del filtro de decisiones que aplica un docente o el sist
 
 ## Ejecutar
 
+Todos los comandos se escriben en la terminal integrada de Visual Studio Code (**Ctrl + Ñ**), con la carpeta `concienciadigital` abierta en VS Code. No se usa CMD, PowerShell ni MSYS2 por fuera de VS Code.
+
 ```powershell
 python src\ley_celulares.py
 ```

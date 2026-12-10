@@ -8,26 +8,30 @@ qué ventana exacta tenés que capturar para que el profe la apruebe.
 
 ---
 
+> **Regla para todas las actividades:** todo lo que sea de consola (instalar, compilar,
+> ejecutar, `git`) se hace desde la **terminal integrada de Visual Studio Code**
+> (`Ctrl + Ñ`), con la carpeta de la actividad abierta en VS Code. No se usa CMD,
+> PowerShell ni MSYS2 en ventanas aparte, y las capturas también se sacan de esa terminal.
+
 ## 1. Instalación del compilador (una sola vez)
 
 Si `g++` no está instalado, instalá **MSYS2**:
 
 1. Descargalo de <https://www.msys2.org/> y ejecutá el instalador.
-2. Abrí **MSYS2 UCRT64** (menú Start → *MSYS2 UCRT64*).
-3. En esa terminal ejecutá:
+2. Abrí VS Code y la terminal integrada (`Ctrl + Ñ`). Desde ahí ejecutá:
 
-```bash
-pacman -S --needed base-devel mingw-w64-ucrt-x86_64-toolchain
+```powershell
+C:\msys64\usr\bin\bash.exe -lc "pacman -S --needed --noconfirm base-devel mingw-w64-ucrt-x86_64-toolchain"
 ```
 
-4. En la terminal de **VS Code** (PowerShell, `Ctrl + Ñ`) verificá:
+3. Cerrá y volvé a abrir VS Code, y en la misma terminal integrada verificá:
 
 ```powershell
 g++ --version
 ```
 
 Debe mostrar la versión del GCC (por ejemplo `g++ (GCC) 13.2.0`). Guardá esa
-ventana: es una de las capturas de la **Actividad 2**.
+captura de la terminal de VS Code: es una de las capturas de la **Actividad 2**.
 
 ### Si las PCs del laboratorio te bloquean la compilación
 

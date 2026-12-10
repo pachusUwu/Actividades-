@@ -31,6 +31,8 @@ Resolución individual de los cuatro ejercicios de razonamiento lógico: primero
 
 ## Compilar y ejecutar
 
+Todos los comandos se escriben en la terminal integrada de Visual Studio Code (**Ctrl + Ñ**), con la carpeta `algoritmica` abierta en VS Code. No se usa CMD, PowerShell ni MSYS2 por fuera de VS Code.
+
 ```powershell
 g++ -std=c++11 src/main.cpp -o src/algoritmica.exe
 .\src\algoritmica.exe

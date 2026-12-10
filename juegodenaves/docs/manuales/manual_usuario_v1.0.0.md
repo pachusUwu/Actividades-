@@ -22,6 +22,8 @@ esquivás asteroides que caen desde arriba y disparás para destruirlos. Tenés
 
 ## 3. Cómo ejecutarlo
 
+Todos los comandos se escriben en la terminal integrada de Visual Studio Code (**Ctrl + Ñ**), con la carpeta `juegodenaves` abierta en VS Code. No se usa CMD, PowerShell ni MSYS2 por fuera de VS Code.
+
 1. Abrí la carpeta `juegodenaves/` en Visual Studio Code.
 2. Presioná `Ctrl + Ñ` para abrir la terminal.
 3. Compilá y ejecutá:

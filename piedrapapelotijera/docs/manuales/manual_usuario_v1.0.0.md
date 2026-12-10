@@ -27,6 +27,8 @@ usando una ruta relativa. Por eso hay que ejecutarlo **desde la carpeta
 
 ### Opción A — Con Visual Studio Code (recomendado)
 
+Todos los comandos se escriben en la terminal integrada de Visual Studio Code (**Ctrl + Ñ**), con la carpeta `piedrapapelotijera` abierta en VS Code. No se usa CMD, PowerShell ni MSYS2 por fuera de VS Code.
+
 1. Abrí la carpeta `piedrapapelotijera/` en VS Code.
 2. Presioná `Ctrl + Ñ` para abrir la terminal.
 3. Ejecutá:

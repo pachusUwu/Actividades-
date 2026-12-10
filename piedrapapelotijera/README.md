@@ -33,6 +33,8 @@ Juego contra la IA de consola donde **cada partida se guarda en disco**
 
 ## Compilar y ejecutar
 
+Todos los comandos se escriben en la terminal integrada de Visual Studio Code (**Ctrl + Ñ**), con la carpeta `piedrapapelotijera` abierta en VS Code. No se usa CMD, PowerShell ni MSYS2 por fuera de VS Code.
+
 ```powershell
 g++ -std=c++11 src/main.cpp -o src/piedrapapelotijera.exe
 .\src\piedrapapelotijera.exe
