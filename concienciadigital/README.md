@@ -44,6 +44,6 @@ python src\ley_celulares.py
 
 - [Informe APA v7](docs/InformeEEST1_LPR2026_ACT10_Ley_Quiroga_v1.0.0.pdf)
 - [Manual del programador (md)](docs/manuales/manual_programador_v1.0.0.md) · [pdf](docs/manuales/manual_programador_v1.0.0.pdf)
-- Evidencias: `capturas/diagrama_flujo.png` (simbología estándar de la Actividad 9), `capturas/diagrama_flujo_papel.jpg` (el mismo diagrama hecho a mano en la carpeta), `capturas/ejecucion_acceso_permitido.png`, `capturas/ejecucion_canalizacion.png`, `capturas/ejecucion_restriccion.png`
+- Evidencias: `capturas/diagrama_flujo.png` (simbología estándar de la Actividad 9), `capturas/Actividad10_Diagrama_de_flujo_a_mano.jpg` (el mismo diagrama hecho a mano en la carpeta), `capturas/ejecucion_acceso_permitido.png`, `capturas/ejecucion_canalizacion.png`, `capturas/ejecucion_restriccion.png`
 
 Licencia MIT (uso escolar) – ver [LICENSE](LICENSE).
