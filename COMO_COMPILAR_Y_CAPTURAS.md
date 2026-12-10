@@ -79,8 +79,10 @@ del Actividad 7 (que lee `src/historial_partidas.txt`) no van a funcionar.
 | 6 | Taller de repaso | `repasogeneral/` | `g++ src/main.cpp -o src/repasogeneral.exe` | `.\src\repasogeneral.exe` |
 | 7 | Piedra, papel o tijera | `piedrapapelotijera/` | `g++ -std=c++11 src/main.cpp -o src/piedrapapelotijera.exe` | `.\src\piedrapapelotijera.exe` |
 | 8 | Juego de naves | `juegodenaves/` | `g++ src/main.cpp -o src/juegodenaves.exe` | `.\src\juegodenaves.exe` |
+| 9 | Práctica en papel | `algoritmica/` | `g++ -std=c++11 src/main.cpp -o src/algoritmica.exe` | `.\src\algoritmica.exe` |
+| 10 | Conciencia digital (Ley 15.678) | `concienciadigital/` | No se compila (Python) | `python src\ley_celulares.py` |
 
-**Python (Actividad 1)** no necesita compilación:
+**Python (Actividades 1 y 10)** no necesita compilación:
 
 ```powershell
 python .\proyecto_python\calculadoraEdad.py
@@ -177,12 +179,22 @@ Si todo está bien, vas a ver:
 > apellido reales**, porque eso es lo que se tiene que ver en la captura.
 > Solo funciona en **Windows** (usa `windows.h` y `conio.h`).
 
+
+### Actividad 10 → `concienciadigital/capturas/`
+
+| Archivo | Qué tiene que verse |
+|---|---|
+| `diagrama_flujo.png` | El diagrama de flujo del filtro de decisiones (simbología de la Actividad 9) |
+| `ejecucion_acceso_permitido.png` | Una ejecución donde el celular está permitido |
+| `ejecucion_canalizacion.png` | Una ejecución que termina en canalización |
+| `ejecucion_restriccion.png` | Una ejecución donde el uso está restringido |
+
 ---
 
 ## 6. Antes de entregar: checklist
 
 - [ ] Reemplacé `Ian Quiroga` por mi nombre y apellido real en **todos** los `.cpp` y `.py`.
-- [ ] Compilé y ejecuté cada una de las 8 actividades sin errores.
+- [ ] Compilé y ejecuté cada una de las 10 actividades sin errores.
 - [ ] Las capturas están guardadas con el **nombre exacto** pedido, dentro de `capturas/`.
 - [ ] El informe **APA v7** está en PDF dentro de `docs/`.
 - [ ] Los manuales están en `docs/manuales/` (Actividades 5 a 8).
